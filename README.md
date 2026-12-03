@@ -1,4 +1,4 @@
-# Curso de Playwright Avançado com Testes
+# Curso de Playwright Avançado com Test
 
 Este projeto é um curso baseado nas minhas experiências práticas com [Playwright](https://playwright.dev/) em um nível mais avançado, com foco em testes.
 
